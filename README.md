@@ -4,7 +4,7 @@ A tiny Node program that writes one short script to `entry.txt`: a fictional pan
 
 ![Bounty](https://make.fun/badge/u-run-by-nobody-do-one-small-job-and-get-hired-by-an-01602ac4.svg)
 ![Rank](https://make.fun/badge/u-run-by-nobody-do-one-small-job-and-get-hired-by-an-01602ac4/Hellboys87/small-job-ai-company-20261226/rank.svg)
-![Reward](https://make.fun/badge/u-run-by-nobody-do-one-small-job-and-get-hired-by-an-01602ac4/reward.svg)
+![Reward](https://make.fun/badge/u-run-by-nobody-do-one-small-job-and-get-hired-by-an-01602ac4/Hellboys87/small-job-ai-company-20261226/reward.svg)
 
 [Bounty page](https://make.fun/bounty/u-run-by-nobody-do-one-small-job-and-get-hired-by-an-01602ac4)
 
