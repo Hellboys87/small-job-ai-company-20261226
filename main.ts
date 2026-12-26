@@ -11,7 +11,7 @@ Black Bean — hearty, smoky, and filling
 Lentil — warm, earthy, and gentle
 Split Pea — classic, mild, and comforting
 Chickpea — bright, spiced, and fresh
-First score: 6/10. Shift lead: "The names sound nice, but a shopper cannot tell one pouch from another. Put what is actually inside each soup and how long it takes to cook."
+First score: 6/10. Shift lead: "Nice words, but smoky, gentle, classic — every pouch sounds the same. A shopper still doesn't know what's inside or how long dinner takes. Fix both."
 Handed in again:
 Black Bean — black beans and smoked paprika; simmer 35 minutes
 Lentil — red lentils and cumin; simmer 20 minutes
